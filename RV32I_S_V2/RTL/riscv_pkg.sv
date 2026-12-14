@@ -140,7 +140,7 @@ typedef struct packed {
     logic       alu_src_a_select;  // 1 = PC, 0 = rs1
     logic       alu_src_b_select;  // 1 = IMM, 0 = rs2
     wb_src_t    wb_src;            // Writeback data source
-    logic [3:0] alu_op;            // ALU function selector
+    alu_opcode_t alu_op;            // ALU function selector
 } control_t;
 
 
